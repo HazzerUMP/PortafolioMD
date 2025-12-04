@@ -1,4 +1,5 @@
 ✨ ¡Hey! Soy Yo
+
 “Soy una persona curiosa, creativa y apasionada por convertir mis ideas en experiencias interactivas.”
 
 Busco transformar mis ideas en espacios interactivos y dinamicos en donde cada elemento tenga una intención. Ya sea una página informativa, una plataforma completa o un concepto experimental, mi objetivo es construir experiencias que no solo funcionen, sino que también hablen, generen curiosidad y se sientan vivas.
@@ -43,5 +44,6 @@ Frameworks / Librerías:
 
 
 🌱 Ahora mismo…
+
 
 Quisiera aprender C# y aventurarme a crear cosas más elaboradas, me apasiona la idea de aplicar mis ideas a un proyecto interactivo.
